@@ -10,7 +10,7 @@ public class Main {
 
         System.out.println("Bem-vindo ao sistema TaskEasy");
         
-        System.out.println("1 - Cadastrar tarefa");
-        System.out.println("2 - Listar tarefas");
+        System.out.println("1 - Cadastrar tarefa.");
+        System.out.println("2 - Listar tarefas.");
     }
 }
